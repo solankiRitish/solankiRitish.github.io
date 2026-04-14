@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solanki Ritish Resume</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f3f4f6;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* A4 */
+    .resume {
+      width: 210mm;
+      min-height: 297mm;
+      display: flex;
+      background: #fff;
+    }
+
+    /* LEFT */
+    .sidebar {
+      width: 260px;
+      background: #e5e7eb;
+      padding: 20px;
+    }
+
+    .sidebar img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+      border: 6px solid #fff;
+      box-shadow: 0 0 0 4px #d1d5db;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    .section h3 {
+      font-size: 13px;
+      letter-spacing: 2px;
+      border-bottom: 2px solid #9ca3af;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .section p,
+    .section li {
+      font-size: 12px;
+      margin-bottom: 6px;
+      color: #374151;
+    }
+
+    ul {
+      padding-left: 15px;
+    }
+
+    /* RIGHT */
+    .main {
+      flex: 1;
+      padding: 20px 30px;
+      position: relative;
+    }
+
+    /* HEADER */
+    .header {
+      background: #374151;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin: -20px -30px 20px -30px;
+    }
+
+    .header h1 {
+      letter-spacing: 6px;
+      font-size: 26px;
+    }
+
+    /* TIMELINE */
+    .main::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #d1d5db;
+    }
+
+    .block {
+      margin-bottom: 18px;
+      position: relative;
+      padding-left: 30px;
+    }
+
+    .block::before {
+      content: '';
+      position: absolute;
+      left: -6px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      background: #374151;
+      border-radius: 50%;
+    }
+
+    .block h3 {
+      font-size: 14px;
+      letter-spacing: 2px;
+      border-bottom: 2px solid #9ca3af;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .block p,
+    li {
+      font-size: 12px;
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    /* PROJECT */
+    .project {
+      margin-bottom: 10px;
+    }
+
+    .project b {
+      font-size: 13px;
+    }
+
+    /* EDUCATION */
+    .edu {
+      margin-bottom: 10px;
+    }
+
+    .edu span {
+      float: right;
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    /* PRINT */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+      }
+
+      .resume {
+        margin: 0;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="resume">
+
+    <!-- LEFT -->
+    <div class="sidebar">
+
+      <img src="images/profile2.jpg">
+
+      <div class="section">
+        <h3>CONTACT</h3>
+        <p>📞 +91-6354611600</p>
+        <p>✉️ ritishsolanki18@gmail.com</p>
+        <p>📍 Rajkot, Gujarat, India</p>
+        <p>🔗 https://github.com/solankiRitish</p>
+        <p>💼 https://www.linkedin.com/in/ritish-solanki</p>
+      </div>
+
+      <div class="section">
+        <h3>SKILLS</h3>
+
+        <p><b>TECHNICAL SKILLS</b></p>
+        <ul>
+          <li>ASP.NET Core (Basic)</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>SQL Server</li>
+          <li>Manual Testing</li>
+          <li>Bug Identification</li>
+          <li>SDLC</li>
+        </ul>
+
+        <p><b>SOFT SKILLS</b></p>
+        <ul>
+          <li>Communication Skills</li>
+          <li>Problem Solving</li>
+          <li>Resume Screening</li>
+          <li>Teamwork & Collaboration</li>
+          <li>Quick Learning</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>LANGUAGES</h3>
+        <ul>
+          <li>English</li>
+          <li>Hindi</li>
+          <li>Gujarati</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>CERTIFICAT</h3>
+        <ul>
+          <li>PL/SQL in Oracle – Infosys</li>
+          <li>AI for All – Intel & Digital India</li>
+          <li>C# Fundamentals – Microsoft</li>
+          <li>Java Programming – Infosys</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="main">
+
+      <div class="header">
+        <h1>SOLANKI RITISH</h1>
+      </div>
+
+      <div class="block">
+        <h3>PROFILE</h3>
+        <p>
+          I am a motivated individual who has worked on college projects using ASP.NET Core, HTML, CSS, and SQL, gaining
+          a strong understanding of web development basics. I am interested in software testing and identifying issues
+          to improve quality. I also have good communication skills and can interact confidently, manage tasks, and
+          learn quickly.
+        </p>
+      </div>
+
+      <div class="block">
+        <h3>PROJECTS</h3>
+
+        <div class="project">
+          <b>Auto News Portal (PHP, MySQL)</b>
+          <ul>
+            <li>Developed a dynamic news portal system with admin panel to manage categories, posts, comments, and
+              content publishing workflow</li>
+            <li>Integrated RSS feeds for automatic real-time news updates, filtering features, and PDF generation for
+              offline access</li>
+            <li>Designed database-driven architecture using PHP and MySQL with structured content management and user
+              interaction handling</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <b>KrishiSetu (ASP.NET Core, SQL Server)</b>
+          <ul>
+            <li>Developed a web-based agricultural platform connecting farmers, drivers, sellers, and buyers with
+              role-based login, profile management, and direct interaction features</li>
+            <li>Implemented modules like equipment/service posting, produce marketplace, geolocation tracking, and
+              weather integration using external APIs</li>
+            <li>Built responsive UI and handled backend logic with ASP.NET, SQL Server, HTML, CSS, and JavaScript
+              ensuring smooth data management</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <b>Health Test Booking System</b>
+          <ul>
+            <li>Developed a web/app-based system for booking health tests with user registration, lab selection, and
+              appointment scheduling features</li>
+            <li>Implemented database structure for users, bookings, labs, and services with real-time data handling
+              using Firebase</li>
+            <li>Designed user-friendly interface and ensured smooth booking process with focus on usability, data
+              management, and system functionality</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="block">
+        <h3>EDUCATION</h3>
+
+        <div class="edu">
+          <b>B.Tech Information Technology</b>
+          <span>(2023 – 2026)</span>
+          <p>RK University, Rajkot</p>
+          <p><b>CGPA: 6.89</b></p>
+        </div>
+
+        <div class="edu">
+          <b>Diploma Computer Engineering</b>
+          <span>(2020 – 2023)</span>
+          <p>Shree Amrutlal Veerpal Parekh Technical Institute, Rajkot</p>
+          <p><b>CGPA: 6.90</b></p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

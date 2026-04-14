@@ -1,0 +1,13 @@
+# Local configurations
+.DS_Store
+Thumbs.db
+*.log
+
+# XAMPP / Local server files
+/php/
+tmp/
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
